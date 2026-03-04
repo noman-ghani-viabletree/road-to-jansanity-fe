@@ -1,0 +1,239 @@
+.selectTeamScreen{
+    width: 100%;
+    .contentWrapper{
+        max-width: 75vw;
+        margin: auto;
+        @media (max-width: 1280px) {
+            max-width: 90%;
+        }
+        .subTitle{
+            max-width: 50vw;
+            margin: 0.6vw auto 1.5vw;
+            @media (max-width: 1280px) {
+                max-width: 100%;
+            }
+        }
+        .selectedTeamsWrapper{
+            gap: 1vw;
+            min-height: 50px;
+            align-items: flex-start;
+            @media (max-width: 768px) {
+                gap: 10px;
+                flex-wrap: wrap;
+            }
+            .selectedTeam{
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 0.2vw;
+                max-width: 80px;
+                text-align: center;
+                @media (max-width: 768px) {
+                    gap: 3px;
+                    width: 50px;
+                }
+                .selectedTeamImgWrap{
+                    width: 4vw;
+                    height: 4vw;
+                    position: relative;
+                    border-radius: 50%;
+                    background: #FFF;
+                    padding: 0.4vw;
+                    @media (max-width: 768px) {
+                        width: 50px;
+                        height: 50px;
+                    }
+                    .selectedTeamImg{
+                        height: 100%;
+                        width: 100%;
+                        object-fit: cover;
+                        border-radius: 50%;
+                        overflow: hidden;
+                    }
+                    .removeImg{
+                        position: absolute;
+                        top: 0;
+                        right: 0;
+                        width: 1.2vw;
+                        height: 1.2vw;
+                        transform: scale(1);
+                        cursor: pointer;
+                        @media (max-width: 768px) {
+                            width: 15px;
+                            height: 15px;
+                        }
+                    }
+                }
+                .teamName{
+                    font-size: 0.8vw;
+                    @media (max-width: 768px) {
+                        font-size: 9px;
+                        line-height: 1.1;
+                        height: 18px;
+                    }
+                }
+            }
+        }
+        .conferencesWrapper{
+            margin: 0.5vw 0 0.8vw 0;
+            padding-top: 0.8vw;
+            border-top: 0.05vw solid rgb(255 255 255 / 20%);
+            @media (max-width: 768px) {
+                flex-wrap: wrap;
+                justify-content: center !important;
+                gap: 10px 20px;
+                margin: 10px 0;
+                padding-top: 10px;
+            }
+            .conference{
+                background-image: url('../assets/backgrounds/confrence-vector.png');
+                background-repeat: no-repeat;
+                background-position: center;
+                background-size: 100% 100%;
+                font-size: 0.8vw;
+                padding: 0.6vw 2vw;
+                min-width: 10.6vw;
+                text-align: center;
+                text-transform: uppercase;
+                @media (max-width: 768px) and (min-width: 481px ) {
+                    min-width: fit-content;
+                    padding: 8px 18px;
+                    font-size: 12px;
+                    width: fit-content;
+                    flex: 1;
+                    flex-basis: fit-content;
+                }
+                @media (max-width: 480px ) {
+                    padding: 5px 20px;
+                    width: calc(50% - 10px);
+                    font-size: 9px;
+                    line-height: 1.1;
+                    height: 30px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                }
+                &.selected{
+                    background-image: url('../assets/backgrounds/confrence-active-vector.png');
+                }
+            }
+        }
+        .searchWrapper{
+            padding-bottom: 0.8vw;
+            border-bottom: 0.05vw solid rgb(255 255 255 / 20%);
+            @media (max-width: 768px) {
+                padding: 10px 0;
+            }
+            .searchIcon{
+                position: absolute;
+                width: 15px;
+                height: 15px;
+                top: 18px;
+                left: 20px;
+                @media (max-width: 768px) {
+                    top: 27px;
+                }
+                
+            }
+            .searchField{
+                @media (min-width: 768px) {
+                    background-image: url('../assets/backgrounds/search-vector.png');
+                }
+                padding-left: 40px;
+                
+            }
+        }
+        .teamsWrapper{
+            flex-wrap: wrap;
+            row-gap: 1.4vw;
+            column-gap: 4.3vw;
+            padding: 1.5vw 0vw;
+            max-height: 18vw;
+            overflow: auto;
+            padding-left: 1.7vw;
+            margin-bottom: 1vw;
+            @media (max-width: 768px) {
+                max-height: unset;
+                overflow: visible;
+                row-gap: 15px;
+                column-gap: 25px;
+                padding: 15px 0;
+                justify-content: center;
+            }
+            .team{
+                cursor: pointer;
+                background-image: url('../assets/backgrounds/team-vector.png');
+                background-repeat: no-repeat;
+                background-position: center;
+                background-size: 100% 100%;
+                width: 15vw;
+                padding: 0 1.5vw;
+                height: 4.4vw;
+                display: flex;
+                text-align: center;
+                &.selected{
+                    background-image: url('../assets/backgrounds/team-active-vector.png');
+                }
+                &.disabled{
+                    display: none;
+                }
+                @media (max-width: 768px) {
+                    width: 100%;
+                    max-width: 145px;
+                    height: 40px;
+                    @media (max-width: 420px) {
+                        max-width: 130px;
+                    }
+                    @media (max-width: 380px) {
+                        width: 110px;
+                    }
+                }
+                .teamImgWrap{
+                    height: 5vw;
+                    width: 5vw;
+                    left: -1.4vw;
+                    top: -0.3vw;
+                    border-radius: 50%;
+                    position: absolute;
+                    overflow: hidden;
+                    background: #FFF;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    padding: 0.4vw;
+                    @media (max-width: 768px) {
+                        height: 47px;
+                        width: 47px;
+                        left: -10px;
+                        top: -3px;
+                    }
+                    .teamImg{
+                        height: 100%;
+                        width: 100%;
+                        object-fit: contain;
+                    }
+                }
+                .teamName{
+                    font-size: .9vw;
+                    max-width: 8.5vw;
+                    margin: auto;
+                    text-align: left;
+                    margin-left: 3vw;
+                    @media (max-width: 1024px) {
+                        margin-left: 4vw;
+                    }
+                    @media (max-width: 768px) {
+                        font-size: 10px;
+                        line-height: 1.2;
+                        max-width: 90px;
+                        margin-left: 35px;
+                    }
+                    @media (max-width: 380px) {
+                        font-size: 9px;
+                    }
+                }
+            }
+        }
+    }
+}

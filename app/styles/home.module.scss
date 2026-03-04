@@ -1,0 +1,98 @@
+.homeScreen{
+  .logoWrapper{
+    max-width: 85%;
+    margin: auto;
+    margin-bottom: 1.5vw;
+    @media (max-width: 768px) {
+      justify-content: center;
+      margin-bottom: 30px;
+    }
+    .logo{
+      width: 20vw;
+      @media (max-width: 1280px) {
+        width: 280px;
+      }
+    }
+  }
+  .contentWrapper{
+    gap: 1vw;
+    max-width: 85%;
+    @media (max-width: 1280px) {
+      gap: 20px;
+    }
+    @media (max-width: 768px) {
+      min-height: calc(100vh - 47vh);
+    }
+    .content{
+      max-height: 20vw;
+      overflow: auto;
+      @media (max-width: 768px) {
+        max-height: 100%;
+      }
+      p{
+        margin-bottom: 1vw;
+        @media (max-width: 1280px) {
+          margin-bottom: 10px;
+        }
+        b{
+          font-weight: 600;
+        }
+      }
+      ol{
+        li{
+          margin-bottom: 1vw;
+          @media (max-width: 1280px) {
+            margin-bottom: 10px;
+          }
+        }
+      }
+    }
+    .buttonWrapper{
+      // margin: 0.6vw 0;
+      @media (max-width: 1280px) {
+        // margin: 20px;
+      }
+    }
+    .bottomLinks{
+      margin-top: 1vw;
+      gap: 1vw;
+      @media (max-width: 768px) {
+        gap: 10px;
+      }
+      a{
+        color: #FFF;
+        border-bottom: 1px solid ;
+      }
+    }
+  }
+}
+.homeScreen2Col{
+  display: flex;
+  align-items: center;
+  @media (max-width: 992px) {
+    flex-direction: column;
+  }
+  .mainLogoWrapper{
+    max-width: 100%;
+    margin: auto;
+    @media (max-width: 992px) {
+      justify-content: center;
+      margin-bottom: 30px;
+    }
+    a{
+      width: 100%;
+      @media (max-width: 992px) {
+        width: fit-content;
+      }
+    }
+    .logo{
+      width: 100%;
+      @media (max-width: 992px) {
+        width: 380px;
+      }
+      @media (max-width: 480px) {
+        width: 300px;
+      }
+    }
+  }
+}

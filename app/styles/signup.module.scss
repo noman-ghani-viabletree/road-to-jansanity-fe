@@ -1,0 +1,50 @@
+.signupScreen{
+  width: 100%;
+  @media (max-width: 768px) {
+    width: 94%;
+  }
+  .contentWrapper{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    @media (max-width: 992px) {
+      flex-direction: column;
+    }
+    @media (max-width: 1280px) {
+
+  
+    }
+    .form{
+      margin: 2vw 0 0;
+      gap: 1.1vw;
+      @media (max-width: 1280px) {
+        margin: 20px 0 0;
+        gap: 20px;
+      }
+    }
+    .mainLogoWrapper{
+      max-width: 100%;
+      margin: auto;
+      @media (max-width: 992px) {
+        justify-content: center;
+        margin-bottom: 30px;
+      }
+      a{
+        width: 100%;
+        @media (max-width: 992px) {
+          width: fit-content;
+        }
+      }
+      .logo{
+        width: 100%;
+        @media (max-width: 992px) {
+          width: 380px;
+        }
+        @media (max-width: 480px) {
+          width: 300px;
+        }
+      }
+    }
+  }
+}

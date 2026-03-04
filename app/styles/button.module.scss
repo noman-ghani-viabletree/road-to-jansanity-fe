@@ -1,0 +1,74 @@
+.pageButtonWrap{
+    position: relative;
+    width: fit-content;
+    height: fit-content;
+    // clip-path: polygon(0px 24px, 24px 0px, 100% 0px, 100% calc(100% - 24px), calc(100% - 24px) 100%, 0px 100%, 0px 36px);
+    clip-path: polygon(15% 0%, 0% 45%, 0% 100%, 85% 100%, 100% 55%, 100% 0%);
+    background: linear-gradient(90deg, #FF617C 0%, #ED204A 100%);
+    text-align: center;
+    .pageButton{
+        padding: 1vw 2vw;
+        min-width: 12vw;
+        width: 100%;
+        transition: background 300ms ease-in-out;
+        outline: none;
+        box-shadow: none;
+        border: none;
+        color: white;
+        overflow: hidden;
+        background: linear-gradient(90deg, #ED204A 0%, #FF617C 100%);
+        display: block;
+        background-size: 12vw;
+        background-repeat: no-repeat;
+        border-radius: 0;
+        // clip-path: polygon(2px 25px, 25px 2px, calc(100% - 2px) 2px, calc(100% - 2px) calc(100% - 25px), calc(100% - 25px) calc(100% - 2px), 2px calc(100% - 2px), 2px 36px);
+        clip-path: polygon(15% 4%, 1% 46%, 1% 96%, 84% 96%, 99% 54%, 99% 4%);
+        font-size: 1vw;
+        &:hover{
+            background-position: -12vw;
+            transition: background 300ms ease-in-out;
+        }
+        &:disabled{
+            background: #303030;  
+            opacity: 0.9;      
+        }
+        
+        @media (max-width: 1280px) {
+            padding: 10px 30px;
+            min-width: 120px;
+            font-size: 16px;
+            background-size: 100%;
+            &:hover{
+                background-position: -100%;
+            }
+        }
+    }
+    .btnRing{
+        clip-path: polygon(15% 4%, 1% 46%, 1% 96%, 84% 96%, 99% 54%, 99% 4%);
+        background: #303030;
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        &:after {
+          content: "";
+          display: block;
+          width: 25px;
+          height: 25px;
+          margin: 8px;
+          border-radius: 50%;
+          border: 3px solid #fff;
+          border-color: #fff transparent #fff transparent;
+          animation: ring 1.2s linear infinite;
+        }
+    }
+    @keyframes ring {
+        0% {
+            transform: rotate(0deg);
+        }
+        100% {
+            transform: rotate(360deg);
+        }
+    }
+}

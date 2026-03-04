@@ -1,0 +1,313 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  .container, .container-lg, .container-md, .container-sm, .container-xl{
+    max-width: 1280px;
+  }
+  .no-padding{padding: 0 !important; }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Quattrocento Sans', sans-serif !important;
+  }
+  h1{
+    font-size: 2.8vw;
+    line-height: 1.2;
+    font-weight: 700;
+    margin: 0;
+    @media (max-width: 1280px) {
+      font-size: 40px;
+    }
+    @media (max-width: 768px) {
+      font-size: 32px;
+    }
+  }
+  h2{
+    font-size: 2vw;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0;
+    @media (max-width: 768px) {
+      font-size: 22px;
+    }
+  }
+  p,li{
+    font-size: 1.1vw;
+    line-height: 1.4;
+    font-weight: 400;
+    margin: 0;
+    @media (max-width: 1280px) {
+      font-size: 14px;
+    }
+    @media (max-width: 768px) {
+      font-size: 12px;
+    }
+  }
+  .success{
+    background: rgb(229, 255, 229);
+    font-weight: 500;
+    color: green;
+    text-transform: capitalize;
+    margin: 5px;
+    padding: 0 10px;
+    border-radius: 3px;
+    width: max-content;
+    font-size: 0.9vw;
+    @media (max-width: 1280px) {
+      font-size: 12px;
+    }
+  }
+  .error{
+    background: #ffc6d0;
+    font-weight: 500;
+    color: red;
+    text-transform: capitalize;
+    margin: 5px;
+    padding: 0 10px;
+    border-radius: 3px;
+    width: max-content;
+    font-size: 0.9vw;
+    @media (max-width: 1280px) {
+      font-size: 12px;
+    }
+  }
+  a {
+    text-decoration: none;
+  }
+  label,input,span{
+    font-weight: 400;
+    font-size: 1vw;
+    line-height: 1.2;
+    @media (max-width: 768px) {
+      font-size: 12px;
+    }
+  }
+  label[for]{
+    cursor: pointer;
+  }
+}
+
+.main{
+  background: url(../assets/backgrounds/bg.png) no-repeat;
+  background-position: center;
+  background-size: cover;
+  min-height: 100vh;
+  width: 100%;
+  padding: 40px 0;
+  @media (max-width: 1280px) {
+    height: auto;
+    background-position: center right;
+    background-attachment: fixed;
+  }
+  &:before{
+    content:"";
+    width: 8vw;
+    height: 15vw;
+    background-image: url(../assets/backgrounds/wing.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    position: fixed;
+    left: 0;
+    bottom: 3vw;
+    z-index: 1;
+    @media (max-width: 1280px) {
+      background-image: url(../assets/backgrounds/pngwing-mobile.png);
+      width: 110px;
+      height: 150px;
+      bottom: 0;
+    }
+    @media (max-width: 768px) {
+      width: 80px;
+      height: 90px;
+    }
+    @media (max-width: 500px) {
+      width: 50px;
+      height: 60px;
+    }
+  }
+  .main-inner-wrapper{
+    background-image: url(../assets/backgrounds/main-inner-vector.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100% 100%;
+    backdrop-filter: blur(15px);
+    align-items: center;
+    // max-width: 1280px;
+    width: 90%;
+    min-height: 88vh;
+    clip-path: polygon(12% 0%, 0% 17%, 0% 100%, 87% 100%, 100% 82%, 100% 0%);
+    padding: 3vw;
+    color: #FFF;
+    overflow: auto;
+    @media (max-width: 1280px) {
+      width: 90%;
+      height: auto;
+      min-height: 94vh;
+    }
+    @media (max-width: 768px) {
+      align-items: flex-start;
+      padding: 50px 15px;
+      clip-path: none;
+      background-image: url(../assets/backgrounds/main-mobile-vector.png);
+    }
+    img{
+      height: auto;
+    }
+  }
+}
+
+/* Chrome, Safari, Edge, Opera */
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+/* ===== Scrollbar CSS ===== */
+/* Firefox */
+* {
+  scrollbar-width: auto;
+  scrollbar-color: rgb(0 0 0 / 60%) rgb(255 255 255 / 10%);
+}
+
+/* Chrome, Edge, and Safari */
+*::-webkit-scrollbar {
+  width: 16px;
+}
+
+*::-webkit-scrollbar-track {
+  background: rgb(255 255 255 / 10%);
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: rgb(0 0 0 / 60%);
+  border-radius: 10px;
+  border: 3px solid rgb(255 255 255 / 10%);
+}
+
+body .react-tel-input .form-control,
+body .react-tel-input .flag-dropdown.open .selected-flag,
+body .react-tel-input .flag-dropdown,
+body .react-tel-input .selected-flag:hover,
+body .react-tel-input .selected-flag:focus,
+body .react-tel-input .flag-dropdown.open{
+  background: transparent;
+  border: none;
+  color: #FFF;
+  height: 100%;
+  box-shadow: none;
+  outline: none;
+  width: 100%;
+}
+body .react-tel-input .form-control{
+  z-index: 2;
+}
+body .react-tel-input .country-list .country-name{
+  color: #000;
+}
+
+body .react-tel-input .selected-flag .arrow{
+  border-left: 3px solid transparent;
+  border-right: 3px solid transparent;
+  border-top: 4px solid #FFF;
+}
+body .react-tel-input .selected-flag .arrow.up{
+  border-top: none;
+  border-bottom: 4px solid #FFF;
+}
+
+// print css start
+.pdfCapture{
+  background-position: right;
+  background-attachment: fixed;
+  background-size: cover;
+  margin: auto;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: fit-content;
+  width: 1100px;
+  min-height: 0;
+  z-index: -99999;
+  &:before{
+    position: absolute;
+    background-image: url(../assets/backgrounds/pngwing-mobile.png);
+    width: 110px;
+    height: 150px;
+    bottom: 0;
+  }
+  .main-inner-wrapper{
+    padding: 50px 60px;
+    clip-path: none;
+    align-items: stretch;
+    height: fit-content;
+    min-height: 0;
+    background: rgb(0 0 0 / 40%);
+    border: 1px solid;
+    .prediction-container{
+      height: 100%;
+      max-width: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      .error{
+        display: none !important;
+      }
+      h1{
+        display: none !important;
+      }
+      .pdf-content{
+        display: block !important;
+      }
+      .pdf-content a{color: #FFF;font-size: 20px;}
+      p{
+        font-size: 10px !important;
+        max-width: 100% !important;
+      }
+      // .w-fit-content{
+      //   width: fit-content;
+      // }
+      .winnerBoxWrapper{
+        .selectedWinner{
+          border: 1px solid;
+          padding: 0 30px;
+          background: rgb(0 0 0 / 40%);
+        }
+        .winnerImg{
+          width: 220px !important;
+          height: 220px !important;
+          margin-top: 30px;
+          margin-bottom: 10px;
+          position: relative;
+          transform: scale(1);
+        }
+        .winnerName{
+          width: fit-content !important;
+          padding: 10px 30px !important;
+          font-size: 20px !important;
+          background: transparent !important;
+          // border: 1px solid #FFF;
+          margin: 20px auto !important;
+        }
+        .downloadWrapper{display: none !important;}
+      }
+      .team{
+        border: 1px solid;
+        border-top-left-radius: 30px;
+        border-bottom-left-radius: 30px;
+        background: rgb(0 0 0 / 40%) !important;
+      }
+    }
+  }
+}
+// print css end

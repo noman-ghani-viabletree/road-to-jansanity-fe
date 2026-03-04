@@ -1,0 +1,182 @@
+.selectTeamScreen{
+    width: 100%;
+    .contentWrapper{
+        max-width: 62vw;
+        margin: auto;
+        @media (max-width: 1280px) {
+            max-width: 90%;
+            width: 100%;
+        }
+        .pdfContent{
+            margin-bottom: -40px;
+            display: none;
+            .pdfLogo{
+                width: 300px;
+                margin: auto;
+            }
+        }
+        
+        .mainWrapper{
+            padding: 1.5vw 0vw;
+            @media (max-width: 1280px) {
+                flex-wrap: wrap;
+                gap: 0 10px;
+                padding: 30px 0;
+            }
+            @media (max-width: 768px) {
+                padding: 10px 0;
+            }
+            .winnerBoxWrapper{
+                @media (max-width: 768px) {
+                    order: -1;
+                    width: 100%;
+                }
+                .btnWinnerScreen{
+                    // margin-bottom: -1.5vw;
+                    @media (max-width: 768px) {
+                        position: absolute;
+                        bottom: 5px;
+                        left: 0;
+                        right: 0;
+                        margin: auto;
+                    }
+                }
+                .winnerBox{
+                    width: 22vw;
+                    height: 22vw;
+                    background-image: url('../assets/backgrounds/winner-box-vector.png');
+                    background-repeat: no-repeat;
+                    background-position: center;
+                    background-size: 100% 100%;
+                    padding: 2vw;
+                    margin-bottom: 3.5vw;
+                    @media (max-width: 768px) {
+                        background-image: url('../assets/backgrounds/winner-box-mobile-vector.png');
+                        width: 100%;
+                        height: 120px;
+                        margin: 10px 0;
+                        justify-content: center !important;
+                        h2{
+                            font-size: 16px;
+                            font-weight: 400;
+                        }
+                    }
+                    
+                }
+                .selectedWinner{
+                    margin-top: 4vw;
+                    @media (max-width: 768px) {
+                        margin: 10px 0 20px;
+                        background-image: url('../assets/backgrounds/winner-box-mobile-vector.png');
+                        background-repeat: no-repeat;
+                        background-position: center;
+                        background-size: 100% 100%;
+                        padding: 10px 0 ;
+                    }
+                    .teamImg{
+                        width: 12vw;
+                        aspect-ratio: 1/1;
+                        background: #FFF;
+                        border-radius: 50%;
+                        padding: 0.3vw;
+                        @media (max-width: 768px) {
+                            width: 55px;
+                        }
+                    }
+                    .winnerName{
+                        font-size: 2vw;
+                        font-weight: 500;
+                        margin: 1vw 0 2vw;
+                        @media (max-width: 768px) {
+                            font-size: 11px;
+                            margin: 5px 0 0;
+                        }
+                    }
+                }
+            }
+            .teamsWrapper{
+                gap: 1.5vw;
+                // padding: 1.5vw 0vw;
+                @media (max-width: 1280px) {
+                    width: 30%;
+                    gap: 15px;
+                    // padding: 30px 0vw;
+                }
+                @media (max-width: 768px) {
+                    width: fit-content;
+                    gap: 20px
+                }
+                .team{
+                    cursor: pointer;
+                    background-image: url('../assets/backgrounds/team-vector.png');
+                    background-repeat: no-repeat;
+                    background-position: center;
+                    background-size: 100% 100%;
+                    width: 13vw;
+                    padding: 0 1.2vw;
+                    text-align: center;
+                    height: 3.8vw;
+                    display: flex;
+                    &.selected{
+                        background-image: url('../assets/backgrounds/team-active-vector.png');
+                    }
+                    
+                    @media (max-width: 768px) {
+                        width: 100%;
+                        width: 145px;
+                        height: 40px;
+                        display: flex;
+                        @media (max-width: 420px) {
+                            width: 130px;
+                        }
+                        @media (max-width: 380px) {
+                            width: 110px;
+                        }
+                    }
+                    
+                    .teamImgWrap{
+                        height: 4.5vw;
+                        width: 4.5vw;
+                        border-radius: 50%;
+                        position: absolute;
+                        left: -1.1vw;
+                        top: -0.3vw;
+                        overflow: hidden;
+                        background: #FFF;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        padding: 0.4vw;
+                        
+                        @media (max-width: 768px) {
+                            height: 47px;
+                            width: 47px;
+                            left: -10px;
+                            top: -3px;
+                        }
+                        .teamImg{
+                            height: 100%;
+                            width: 100%;
+                        }
+                    }
+                    .teamName{
+                        font-size: .9vw;
+                        max-width: 8.5vw;
+                        margin: auto;
+                        text-align: left;
+                        margin-left: 3vw;
+                        @media (max-width: 1024px) {
+                            margin-left: 4vw;
+                        }
+                        @media (max-width: 768px) {
+                            font-size: 10px;
+                            line-height: 1.2;
+                            max-width: 90px;
+                            margin-left: 35px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
